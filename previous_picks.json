@@ -820,8 +820,8 @@
         "HSBA.L"
     ],
     "2026-11-28": [
-        "HSBA.L",
-        "RIO.L",
-        "SHEL.L"
+        "SHEL.L",
+        "BP.L",
+        "RIO.L"
     ]
 }
