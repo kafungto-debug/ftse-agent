@@ -843,5 +843,10 @@
         "HSBA.L",
         "BARC.L",
         "RIO.L"
+    ],
+    "2026-12-03": [
+        "BARC.L",
+        "SHEL.L",
+        "HSBA.L"
     ]
 }
