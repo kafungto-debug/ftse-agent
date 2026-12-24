@@ -948,5 +948,10 @@
         "SHEL.L",
         "BARC.L",
         "HSBA.L"
+    ],
+    "2026-12-24": [
+        "SHEL.L",
+        "BARC.L",
+        "BP.L"
     ]
 }
